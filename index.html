@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport " content="width=device-width, initial-scall=1.0">
+        <title>My TOdo List</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>MY Tasks</h1>
+            <p>Stay organized, get things done</p>
+            <div class="input-box">
+               <input type="text" id="taskInput" placeholder="Enter your task...">
+               <button onclick="addTask()">+</button>
+            </div>
+
+            <div class="stats">
+                <span>Total: <b id="total">0</b></span>
+                <span>Completed: <b id="completed">0</b></span>
+            </div>
+
+            <ul id="taskList"></ul>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
